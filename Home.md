@@ -10,6 +10,6 @@ Linfinity SG3626 gate driver -> Microchip TC426 works fine with a 1K pull up res
 
 Schematic file can be opened and edited with KiCAD (free)
 
-Simulation files can be opened at https://www.falstad.com/circuit/ and uploading the .txt file
+Simulation files can be opened at https://www.falstad.com/circuit/ Upload the .txt file
 
 Use this information at your own risk.
